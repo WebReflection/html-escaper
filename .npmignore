@@ -3,6 +3,7 @@ node_modules/*
 .DS_Store
 .gitignore
 .travis.yml
+test
 test.js
 rollup.config.js
 package-lock.json
